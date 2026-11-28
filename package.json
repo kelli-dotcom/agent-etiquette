@@ -1,6 +1,6 @@
 {
   "name": "agent-etiquette",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Multi-agent workflow rules, handoff schemas, and loop caps for AI coding agents.",
   "type": "module",
   "main": "scripts/validate-handoff.mjs",

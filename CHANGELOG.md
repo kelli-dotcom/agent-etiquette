@@ -1,5 +1,22 @@
 # Changelog
 
+## 1.0.1 — 2026-11-28
+
+What changed in this release:
+
+- agent-etiquette synced from its canonical (keeps this repo's own signature color).
+- repo-audit synced from its canonical.
+- skill-use synced from its canonical.
+- likeness-gate synced from its canonical.
+
+What breaks in 1.0.1:
+
+- Nothing breaking.
+
+What a dev should check before updating:
+
+- Read this entry first, then update only if they want the new bits.
+
 ## v1.0.0 — 2026-11-21
 - Initial public release of **Agent Etiquette**.
 - Added lightweight root router `AGENTS.md` (progressive disclosure, 3-agent concurrency cap).

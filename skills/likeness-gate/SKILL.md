@@ -36,7 +36,13 @@ Read each line of the copy against the standard, one line at a time:
 A line that fails any of these is rewritten or removed. The owner
 approves the exact wording before it ships.
 
-## What the gate does not do
+## What it is not
+
+- It is not the method. Human HQ builds the deep voice standard. The gate only checks copy against the standard that already exists.
+- It is not a score. There is no number, no grade. A line sounds like the owner, or it does not.
+- It is not a rewrite. It does not write the line better. It says the line fails, and the owner rewrites it or it comes out.
+
+## What it never does
 
 - It does not write the copy. It checks it.
 - It does not build the voice standard. The owner writes it. Human HQ

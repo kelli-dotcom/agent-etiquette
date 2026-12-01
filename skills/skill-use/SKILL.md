@@ -70,6 +70,12 @@ lines, so the handoff stays five lines and under 1 KB.
 - The record was written after the job.
 - All three, or it does not count.
 
+## What it is not
+
+- It is not the job. It checks whether the right skills were used. It does not do the work itself.
+- It is not a list of every skill. It checks the skills that apply to the repo, and only those.
+- It is not a score. There is no grade for a repo, only the record of what was read, followed, and written down.
+
 ## What this skill does not do
 
 - It does not do the job itself. Each skill does its own job.
@@ -78,6 +84,11 @@ lines, so the handoff stays five lines and under 1 KB.
 - It does not punish. It reports what is missing, and the agent
   facilitates the fix.
 
+## Real cases
+
+- The Nov 30 feather-speed build recorded its skills used in HANDOFF.md: prove-it, skill-writer, likeness-gate, the genius suite, and the empathy skills, all read live first. Source: feather-speed HANDOFF.md, "Skills used".
+- The Dec 1 agent-ready inventory read the genius suite, the empathy skills, and the likeness gate live from the repos before checking a single repo, and recorded the standard it used. Source: agent-ready-inventory-2026-12-01.md.
+- The repoverse-master registry work recorded its skills used: skill-recommender and repo-promoter wired the registry, and skill-use and skill-recommender added the triggers. Source: repoverse-master HANDOFF.md, "Skills used".
 
 ## The rule
 

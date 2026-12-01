@@ -69,6 +69,18 @@ The repo's own audit, verify command, and README are claims, not proof, so the a
 - A file that is large because it is a picture or a doc. Pictures and docs
   are not code. Judge them by their own rule.
 
+## What it is not
+
+- It is not the repo's own check. The verify command and the smoke test are claims. The audit measures again, from the raw files.
+- It is not a rewrite. It finds what fails and reports it. It does not fix the repo.
+- It is not a grade. It is pass or fail per claim, with the exact numbers beside each one.
+
+## What it never does
+
+- It never trusts the repo's own numbers. Every number is measured a second time, from the raw files.
+- It never marks a claim pass without a measurement behind it.
+- It never audits from memory or from a summary. It works from a fresh copy of the files.
+
 ## After the audit
 
 - Fix what failed, or write the fix into the repo's mistakes log with the

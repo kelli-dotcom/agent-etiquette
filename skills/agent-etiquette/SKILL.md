@@ -35,6 +35,13 @@ Use when an agent starts work or hands off.
   behave while building.
 - It is not optional. It runs on every step.
 
+## What it never does
+
+- It never opens with filler. No robotic openers, no apologies, no throat-clearing.
+- It never claims a task is complete without verification. No fabricated outputs, no guessed file states, no unverified URLs.
+- It never tries a third time. After two failed attempts with the same error, it halts and reports.
+- It never loads every skill and schema up front. It loads on demand, and passes state only through the handoff.
+
 ## Real cases
 
 - A fix failed twice the same way. The agent stopped, reported the exact

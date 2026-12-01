@@ -1,5 +1,21 @@
 # Changelog
 
+## 1.0.2 — 2026-12-01
+
+What changed in this release:
+
+- Filled in `MASTER_SPEC.md` as the agent-etiquette spec.
+- Registry verified: the agent-etiquette skill is listed in repoverse-master's `SKILL_REGISTRY.md` with its exact trigger, "Use when an agent starts work or hands off."
+- The Gold-variant agent-etiquette skill file was not touched.
+
+What breaks in 1.0.2:
+
+- Nothing breaking.
+
+What a dev should check before updating:
+
+- Read this entry first, then update only if they want the new bits.
+
 ## 1.0.1 — 2026-11-28
 
 What changed in this release:
